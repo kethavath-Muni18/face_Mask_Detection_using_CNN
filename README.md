@@ -80,7 +80,7 @@ Clone the repository:
 bash
 Copy
 Edit
-git clone https://github.com/yestto/FaceMaskDetection-CNN.git
+git clone https://github.com/kethavath-Muni18/face_Mask_Detection_using_CNN.git
 cd FaceMaskDetection-CNN
 Install dependencies:
 
